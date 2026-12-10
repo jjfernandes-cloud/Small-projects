@@ -1,0 +1,2 @@
+# Small-projects
+A collection of self-made mini project that adress direct needs
